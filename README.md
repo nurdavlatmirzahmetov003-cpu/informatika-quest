@@ -63,3 +63,8 @@ Bug reports and pull requests are welcome. Please open an issue first for larger
 The source code is released under the [MIT License](LICENSE).
 
 **Third-party materials:** Photos are from Pexels (`ASSETS.md`). Unity models are credited in `unity/MODEL-CREDITS.json`; some are CC BY 4.0 and CC BY-SA 4.0. Bundled speech and OCR components (Piper/eSpeak NG, ONNX Runtime, Tesseract) keep their own licences; eSpeak NG is GPL-3.0. These materials keep their own licences.
+
+
+## Public classroom examples
+
+The ten bundled student records are synthetic demonstration accounts. Usernames are demo.student01 through demo.student10; example passwords are DemoStudent01! through DemoStudent10!. They are public fixtures, not private accounts. Create separate identities and credentials for real classrooms. Previous fixture identifiers are not reused by this public sample set.
